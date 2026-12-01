@@ -1,0 +1,5 @@
+Model,ROC-AUC,PR-AUC,Precision@80%Recall,Time (s)
+Logistic Regression,0.837,0.231,0.154,0.046
+Random Forest,0.816,0.227,0.149,0.784
+XGBoost,0.801,0.169,0.121,0.731
+TabPFN,0.832,0.204,0.184,446.139
